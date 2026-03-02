@@ -1,0 +1,46 @@
+{
+    "name": "test",
+    "page_width": 11.0,
+    "page_height": 8.0,
+    "positions": {
+        "Gender": {
+            "x": 66,
+            "y": 72,
+            "font_family": "BKANT",
+            "font_size": 18
+        },
+        "Student Name": {
+            "x": 240,
+            "y": 73,
+            "font_family": "Helvetica",
+            "font_size": 16
+        },
+        "Date of Birth": {
+            "x": 388,
+            "y": 79,
+            "font_family": "Helvetica",
+            "font_size": 12
+        },
+        "Total": {
+            "x": 523,
+            "y": 74,
+            "font_family": "Helvetica",
+            "font_size": 12
+        },
+        "this is test": {
+            "x": 339,
+            "y": 251,
+            "font_family": "PRISTINA",
+            "font_size": 19
+        },
+        "Name": {
+            "x": 272,
+            "y": 184,
+            "font_family": "Helvetica",
+            "font_size": 12
+        }
+    },
+    "background": "C:/Users/win 10/Downloads/8bc741a7-4857-47a6-9199-cc69d2875437.jpg",
+    "x_offset": 0.0,
+    "y_offset": 0.0
+}

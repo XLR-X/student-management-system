@@ -1,0 +1,76 @@
+{
+    "name": "Certificate",
+    "page_width": 11.0,
+    "page_height": 8.0,
+    "positions": {
+        "Roll No": {
+            "x": 125,
+            "y": 56,
+            "font_family": "ZapfChancery-Italic",
+            "font_size": 16
+        },
+        "Date": {
+            "x": 630,
+            "y": 59,
+            "font_family": "ZapfChancery-Italic",
+            "font_size": 16
+        },
+        "Student Name": {
+            "x": 337,
+            "y": 194,
+            "font_family": "ZapfChancery-Italic",
+            "font_size": 16
+        },
+        "Father Name": {
+            "x": 291,
+            "y": 227,
+            "font_family": "ZapfChancery-Italic",
+            "font_size": 16
+        },
+        "Year": {
+            "x": 621,
+            "y": 225,
+            "font_family": "ZapfChancery-Italic",
+            "font_size": 16
+        },
+        "Subject": {
+            "x": 290,
+            "y": 301,
+            "font_family": "ZapfChancery-Italic",
+            "font_size": 16
+        },
+        "Division": {
+            "x": 638,
+            "y": 298,
+            "font_family": "ZapfChancery-Italic",
+            "font_size": 16
+        },
+        "Theory 1": {
+            "x": 291,
+            "y": 335,
+            "font_family": "ZapfChancery-Italic",
+            "font_size": 16
+        },
+        "District": {
+            "x": 604,
+            "y": 370,
+            "font_family": "ZapfChancery-Italic",
+            "font_size": 16
+        },
+        "Session Name": {
+            "x": 622,
+            "y": 265,
+            "font_family": "ZapfChancery-Italic",
+            "font_size": 14
+        },
+        "School Name": {
+            "x": 291,
+            "y": 373,
+            "font_family": "ZapfChancery-Italic",
+            "font_size": 16
+        }
+    },
+    "background": "C:/Users/win 10/Desktop/pyqt5/templates/certi.jpg",
+    "x_offset": 0.0,
+    "y_offset": -12.0
+}
